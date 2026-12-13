@@ -1,0 +1,9 @@
+{
+ "item.videogameds.ds_black": "Videogame DS (Preto)",
+ "item.videogameds.ds_blue": "Videogame DS (Azul)",
+ "item.videogameds.ds_white": "Videogame DS (Branco)",
+ "itemGroup.videogameds": "Videogame DS",
+ "tooltip.videogameds.1": "Botão direito: abrir o aparelho",
+ "tooltip.videogameds.2": "Botão direito aberto: usar",
+ "tooltip.videogameds.3": "Shift + botão direito: fechar"
+}
